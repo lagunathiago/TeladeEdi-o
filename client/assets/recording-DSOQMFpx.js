@@ -1,0 +1,1 @@
+import{j as e}from"./index-0_Ovvb9A.js";function n(){return e.jsx("div",{className:"flex h-screen items-center justify-center bg-zinc-950 text-white",children:e.jsx("h1",{className:"text-2xl font-bold",children:"Tela de Gravação"})})}export{n as component};
